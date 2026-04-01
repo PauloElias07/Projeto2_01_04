@@ -1,7 +1,6 @@
 import fs from 'fs/promises'
 import chalk from 'chalk'
 
-// Expressão Regular fornecida
 const regexLinks = /\[([^\]]*)\]\((https?:\/\/[^$#\s].[^\s]*)\)/g
 
 async function extrairLinks() {
